@@ -13,7 +13,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-david--correa-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/david-correa-0520b1321)
 [![GitHub](https://img.shields.io/badge/GitHub-david--c96-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/david-c96)
-[![Email](https://img.shields.io/badge/Email-risas960525@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:risas960525@gmail.com)
+[![Email](https://img.shields.io/badge/Email-risas960525@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:david.correa.dev@gmail.com)
 [![Location](https://img.shields.io/badge/📍-Medellín,_Colombia-FFD700?style=flat-square)](https://maps.google.com/?q=Medellin,Colombia)
 
 </div>
